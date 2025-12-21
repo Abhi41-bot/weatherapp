@@ -13,7 +13,7 @@ searchfield.addEventListener("input", function (){
 
 form.addEventListener("submit", searchforcity);
 
-let target_location = "mumbai";
+let target_location = "basti";
 
 const fetchresult = async (target_location) => {
     let url = `https://api.weatherapi.com/v1/current.json?key=1a1b081ce330421b852124840253011&q=${target_location}&aqi=no`;
@@ -53,3 +53,4 @@ function searchforcity(event) {
 }
 
 fetchresult(target_location);
+
